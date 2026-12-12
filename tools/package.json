@@ -1,0 +1,1 @@
+{"dependencies":{"playwright":"^1.49.0"},"description":"Screenshot and play-test tooling for The Verdant Vault (not part of the game).","name":"verdant-vault-tools","private":true,"type":"module"}
